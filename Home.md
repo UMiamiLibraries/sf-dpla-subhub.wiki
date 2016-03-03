@@ -1,3 +1,3 @@
-South Florida DPLA Sub-hub Wiki
+South Florida DPLA Hub Wiki
 ---
 
