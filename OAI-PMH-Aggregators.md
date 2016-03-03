@@ -1,5 +1,5 @@
 OAI-PMH Aggregators
 ---
-* [http://repox.sysresearch.org](Repox)
+* [Repox](http://repox.sysresearch.org)
 * [OAICat](http://www.oclc.org/research/themes/data-science/oaicat.html)
 
