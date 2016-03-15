@@ -1,5 +1,3 @@
-# OAI-PMH Base URLs
-
 This is a listing of the URLs for OAI-PMH endpoints provided by participants. 
 
 |Institution        |   Repository Base URL                        | Thumbnail URL | Metadata Formats |
